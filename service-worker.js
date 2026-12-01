@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/3.6.3/workbox-sw.js");
 
 importScripts(
-  "precache-manifest.7a5893687e6738769912e808eb3cabeb.js"
+  "precache-manifest.c32553c6f0e423d520ae694ac7ee2b43.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "vue-template"});
